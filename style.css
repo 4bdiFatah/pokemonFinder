@@ -1,0 +1,72 @@
+body{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.input-btn-container button img {
+    width: 25px;
+}
+
+.input-btn-container button {
+    border-radius: 50%;
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: transparent;
+    border: none;
+}
+
+.input-btn-container input {
+    width: 300px;
+    height: 40px;
+    padding: 0 20px;
+    font-size: 1.2rem;
+}
+
+.input-btn-container input::placeholder {
+    padding: 0 3px;
+    font-size: 1.2rem;
+}
+
+.input-btn-container {
+    width: 300px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+}
+
+
+.input-btn-container button:hover {
+    background-color: rgba(229, 255, 0, 0.9);
+}
+
+.img-container {
+    width: 300px;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 200px;
+    margin-top: 50px;
+    flex-direction: column;
+    display: none;
+    text-align: center;
+}
+
+.img-container img {
+    width: 100px;
+}
+
+
+#errorDisplay {
+    text-align: center;
+    font-size: 1.2rem;
+    color: red;
+    font-weight: bold;
+}
